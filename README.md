@@ -1,48 +1,27 @@
-# Jacob Wang (`@wtjjacobj`)
+# Tangjie Wang, Ph.D. (`@wtjjacobj`)
 
-**AI Agent & Full-Stack Automation Engineer**  
-Building production **MCP servers**, **multi-agent harnesses**, **local multimodal automation**, and **quantitative data pipelines**.
+**Web3 / DeFi Systems, Quantitative Research & AI Agent Engineer** · Relocating to Hong Kong  
+Ph.D. in Road & Railway Engineering (Chang'an University, 2025) · ORCID [`0000-0001-5992-3772`](https://orcid.org/0000-0001-5992-3772)
 
-[![Remote Status](https://img.shields.io/badge/Remote_Ready-Open_to_Global_Roles-10b981?style=flat-square)](#remote-collaboration)
-[![Timezone](https://img.shields.io/badge/Timezone-UTC%2B8_(Async--First)-3b82f6?style=flat-square)](#remote-collaboration)
-[![Focus](https://img.shields.io/badge/Focus-AI_Agents_%7C_MCP_%7C_Automation-6366f1?style=flat-square)](#featured-engineering-projects)
+Building **Rust (`alloy`, `revm`, `tokio`) + Solidity (Foundry)** on-chain research and shadow-mode execution systems, **causal quantitative backtesting pipelines**, and **read-only / guardrailed Model Context Protocol (MCP) & multi-agent tooling**.
 
 ---
 
-### What I Build
+### Selected Open-Source Systems
 
-- **Agent Infrastructure & MCP Tooling** — Capability discovery engines, modular skill architectures (200+ modules), deterministic quality gates, and multi-platform agent runtimes (CLI, Telegram, Discord, Lark/Feishu).
-- **Multimodal & Edge UI Automation** — Hybrid architectures pairing zero-token deterministic finite-state machines (L0) with local Vision-Language Models (Apple Silicon MLX LoRA) and native Android `AccessibilityService` clients.
-- **Quantitative & Research Multi-Agent Systems** — Multi-persona investment analysis frameworks, DuckDB + Python factor backtesting across 330+ industry sectors, and automated multi-database literature pipelines.
-
----
-
-### Featured Engineering Projects
-
-| Project | Domain | Architecture & Highlights | Stack |
+| Repository | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| **[ai-scout](https://github.com/wtjjacobj/ai-scout)** | MCP Server & Discovery | Capability discovery engine indexing **2,200+ AI tools, skills & MCP servers** with quality-weighted semantic search and automated daily GitHub Actions enrichment. | `Python` `MCP` `TF-IDF` `GitHub Actions` |
-| **[hermes-agent](https://github.com/wtjjacobj/hermes-agent)** | Agent Runtime | Modular MCP-native AI agent platform with **200+ hot-pluggable skill modules**, intelligent multi-LLM task routing, and unified Telegram / Discord / Feishu / CLI deployment. | `Python` `MCP` `Multi-LLM` `Bots` |
-| **[cmb-redpacket-pilot](https://github.com/wtjjacobj/cmb-redpacket-pilot)** | Multimodal Automation | Standalone Android 11+ `AccessibilityService` automation framework with **L0 zero-token deterministic FSM**, VLM fallback, Apple Silicon MLX LoRA distillation, and hardcoded `SafetyGate`. | `Python` `Kotlin` `FastAPI` `MLX` `VLM` |
-| **[bili-publisher-grok-v2](https://github.com/wtjjacobj/bili-publisher-grok-v2)** | LLM Media Harness | Local-first video localization & publishing harness: deterministic media download/subtitling paired with **evidence-gated (`content_brief.json`)** LLM metadata generation and resumable checkpoints. | `TypeScript` `Python` `FFmpeg` `LLM Harness` |
-| **[ai-hedge-fund-ashare](https://github.com/wtjjacobj/ai-hedge-fund-ashare)** | Multi-Agent Quant | Multi-agent equity research system orchestrating **19 valuation personas** over a DuckDB + AKShare pipeline covering 5,000+ equities with quantitative signal fusion. | `Python` `DuckDB` `Multi-Agent` `Quant` |
-| **[academic-research-pipeline](https://github.com/wtjjacobj/academic-research-pipeline)** | Research Automation | **12-agent collaborative research pipeline** supporting 10 execution modes and parallel retrieval across arXiv, PubMed, Semantic Scholar, OpenAlex, and Google Scholar. | `Python` `Multi-Agent` `arXiv` `NLP` |
-
-> Also explore: **[astock-industry-analysis](https://github.com/wtjjacobj/astock-industry-analysis)** — Cross-sectional momentum signal detection (`C5+A2`), multi-factor Rank-IC rotation analysis, and backtesting across 337 Level-3 industries.
+| **[liquidation-forensics](https://github.com/wtjjacobj/liquidation-forensics)** | DeFi Research & Shadow Execution | Read-only-first multi-chain liquidation stack (HyperEVM, Base, Arc — Morpho Blue, HyperLend, Aave V3; `live_trading: false` dual-lock): `AtomicLiquidator.sol` with UniV3/Algebra callbacks & early-exit guards (`73/73` local Foundry + `5/5` HyperEVM fork tests), Rust hot-path engine (`alloy 2.10`, `revm 43.0`, multi-tick quoter, HyperSync/`Multicall3`; `17/17` tests, `0` clippy warnings), and Python shadow reconciler (`279/279` `pytest`). | `Rust` `Solidity` `Python` `Foundry` `SQLite` |
+| **[uniswap-v4-rebalancer](https://github.com/wtjjacobj/uniswap-v4-rebalancer)** | Uniswap V4 / DeFi Keeper | Single-`unlock()` flash-accounting V4 LP rebalancer (`burn -> 14-step SqrtPriceMath impact-aware binary-search swap -> mint`) with multi-pool principal isolation, owner/keeper role split, and 5-layer circuit-breaker keeper (`DRY_RUN=true` default; mainnet-fork verified, pre-deployment). | `Solidity` `Foundry` `TypeScript` `Bun` `viem` |
+| **[ai-scout](https://github.com/wtjjacobj/ai-scout)** | MCP Server & Discovery | Capability discovery MCP server indexing AI tools, skills & MCP servers with quality-weighted retrieval and automated GitHub Actions enrichment. | `Python` `MCP` `SQLite` `GitHub Actions` |
+| **[astock-industry-analysis](https://github.com/wtjjacobj/astock-industry-analysis)** | Quantitative Equity Research | Cross-sectional momentum signal detection (`C5+A2`), multi-factor Rank-IC sector-rotation diagnostics, and backtesting across 337 Level-3 industries. | `Python` `Quant` `Factor Research` |
+| **[lido-stvaults-risk-mcp](https://github.com/wuhuplus-svg/lido-stvaults-risk-mcp)** *(secondary handle)* | DeFi Risk MCP | Non-custodial MCP server, CLI & live IPFS Merkle audit feed for Lido V3 stVaults (`VaultHub`, `OperatorGrid`, `LazyOracle`), WithdrawalQueue vs. multi-DEX exit routing, and Dual Governance risk. | `Python` `FastMCP` `DeFi Risk` |
+| **[uniswap-session-pricing](https://github.com/wuhuplus-svg/uniswap-session-pricing)** *(secondary handle)* | Uniswap V4 Hook Research | Session-Aware Pricing & Contingent Escrow Hook Standard prototype (`#26297`) with Solidity contracts, calibration scripts, and SDK. | `Solidity` `Uniswap V4` `TypeScript` `Python` |
 
 ---
 
-### Core Stack
+### Core Technical Stack
 
-- **Languages**: Python, TypeScript / JavaScript, SQL, Bash, Kotlin (Android Accessibility)
-- **AI & Agent Engineering**: Model Context Protocol (MCP), Multi-Agent Harnesses, OpenAI / Anthropic / Grok / DeepSeek APIs, Apple Silicon MLX (LoRA & VLM), Prompt & Schema Quality Gates
-- **Backend & Data**: FastAPI, Node.js, DuckDB, SQLite, Async Collectors, Vector & TF-IDF Retrieval
-- **DevOps & Remote Tooling**: GitHub Actions CI/CD, Docker, Devcontainers / Codespaces, Linux VPS, SSH-Signed Git Workflows
-
----
-
-### Remote Collaboration
-
-- **Work Style**: Async-first, written-spec driven, self-directed delivery from architecture to production CI.
-- **Timezone**: `UTC+8` — comfortable with async handoffs globally and live overlap windows across **APAC**, **Europe morning**, and **US West Coast afternoon/evening**.
-- **Availability**: Open to **full-time remote engineering roles**, **founding/core AI engineer positions**, and **high-impact technical consulting**.
+- **Systems & Smart Contracts**: Rust (`alloy`, `revm`, `tokio`, `axum`, `rusqlite`), Solidity (`Foundry`), TypeScript (`Bun`, `viem`)
+- **Quantitative & Data Engineering**: Python (`pandas`, `numpy`, `scipy`, `LightGBM`, `PyTorch`, `pytest`), DuckDB, SQLite WAL, Pine Script
+- **AI Agents & Tooling**: Model Context Protocol (`FastMCP`), deterministic FSM + LLM hybrid harnesses, schema & evaluation gates, Apple Silicon MLX / LoRA, Atlassian Forge (zero-egress SaaS)
